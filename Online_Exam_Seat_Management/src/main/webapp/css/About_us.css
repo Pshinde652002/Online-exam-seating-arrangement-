@@ -1,0 +1,51 @@
+@charset "ISO-8859-1";
+body
+{
+	background-image:url('images/pngtree1.jpg');
+	background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-size: 100% 100%;	
+}
+
+.main
+{
+	height:620px;
+	width:1290px;
+	background-color:transperent;
+	margin:-10px 0 0 230px;
+	border-radius:9px;
+}
+
+.btn
+{
+	margin:0 0 0 20px;
+}
+
+.head
+{
+	background:linear-gradient(to right, #808080 0%, #333333 100%);
+	padding-bottom:10px;
+	color:white;
+}
+
+.about
+{
+	margin-right:25px;
+	margin-left:25px;
+	text-decoration:none;
+	color:white;
+}
+
+footer
+{
+	text-align:center;
+	background:linear-gradient(to right, #808080 0%, #333333 100%);
+    height:76px;
+    color:white;
+}
+
+h4
+{
+    padding-top:30px;
+}
+

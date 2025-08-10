@@ -1,0 +1,37 @@
+@charset "ISO-8859-1";
+
+body
+{
+    background-image: url('images/pngtree1.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed; 
+    background-size: 100% 100%;
+}
+
+.main
+{
+	height:570px;
+	width:1000px;
+	background-color:transparent;
+	margin:30px 0 0 350px;
+	border:solid 2px;
+	box-shadow:3px 3px 3px 3px #d6e0f5;
+	color:white;
+}
+
+table{
+	
+	border:solid 1px white;
+	text-align:center;
+	margin-left:95px;
+}
+
+th{
+	font-size:18px;
+	border:solid 1px white;
+	padding:0 50px 0 50px;
+}
+
+tr td{
+	border:solid 1px white;
+}

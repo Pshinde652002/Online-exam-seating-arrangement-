@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-17">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src/main/java"/>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.web.container"/>
+	<classpathentry kind="con" path="org.eclipse.jst.j2ee.internal.module.container"/>
+	<classpathentry kind="con" path="org.eclipse.jst.server.core.container/org.eclipse.jst.server.tomcat.runtimeTarget/Apache Tomcat v10.1"/>
+	<classpathentry kind="lib" path="C:/Report Connection/Report Jar Files (Web)/mysql-connector-java-5.1.40-bin.jar"/>
+	<classpathentry kind="lib" path="D:/javax.mail.jar"/>
+	<classpathentry kind="lib" path="D:/activation.jar"/>
+	<classpathentry kind="lib" path="D:/mail.jar (2)/mail.jar"/>
+	<classpathentry kind="lib" path="D:/gson-2.2.3.jar/gson-2.2.3.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-beanutils-1.8.3.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-collections-3.0.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-digester-2.1.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-javaflow.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-lang3-3.5.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-lang3-3.5-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-lang3-3.5-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-lang3-3.5-tests.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-lang3-3.5-test-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/commons-logging-1.1.1.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/groovy-all-1.8.0.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/itext-2.1.7.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/jasperreports-5.6.0.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/jasperreports-fonts.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/jasperreports-javaflow.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/log4j.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/mysql-connector-java-5.1.40-bin.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/poi-3.9.jar"/>
+	<classpathentry kind="lib" path="D:/Java Reports Material/Online Projects (web)/Report Jar Files (Web)/xalan.jar"/>
+	<classpathentry kind="output" path="build/classes"/>
+</classpath>
